@@ -1,0 +1,1 @@
+# Linguistic-Register-and-Archived-Reddit-Scores-Around-Speculative-Price-Maxima
